@@ -1,4 +1,3 @@
-# PlainScript
 - **What is PlainScript?**
 PlainScript Is a programming language that coded in python, and after your'e executing the file, you can do the normal things of programming languages(adding variables, creating functions, if|else, and more...)
 - **how do I  install PlainScript?**
